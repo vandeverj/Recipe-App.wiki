@@ -4,3 +4,5 @@
 [Original Use-Case diagram](https://raw.githubusercontent.com/vandeverj/Recipe-App/main/Use-Case-1.png)
 
 [Non Functional Requirements Document](https://github.com/vandeverj/Recipe-App/wiki/Non-Functional-Requirements-Document)
+
+[Improved use case diagram](https://raw.githubusercontent.com/vandeverj/Recipe-App/main/pics/Use-Case-2.png)
