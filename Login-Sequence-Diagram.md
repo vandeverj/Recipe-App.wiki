@@ -8,3 +8,4 @@
 |Global.UserID=Record.UserID
 |UserInterface.displayPage("ThankYou.html")|
 
+![](https://raw.githubusercontent.com/vandeverj/Recipe-App/main/Vandever-Jacquelyn-Exercise-4.png)
