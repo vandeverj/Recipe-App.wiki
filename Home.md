@@ -8,3 +8,5 @@
 [Improved use case diagram](https://raw.githubusercontent.com/vandeverj/Recipe-App/main/pics/Use-Case-2.png)
 
 [Registration Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://raw.githubusercontent.com/vandeverj/Recipe-App/main/Vandever-Jacquelyn-Exercise-4.png)
