@@ -9,4 +9,4 @@
 
 [Registration Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Registration-Sequence-Diagram)
 
-[Login Sequence Diagram](https://raw.githubusercontent.com/vandeverj/Recipe-App/main/Vandever-Jacquelyn-Exercise-4.png)
+[Login Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Login-Sequence-Diagram)
