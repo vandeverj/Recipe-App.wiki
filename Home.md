@@ -17,3 +17,4 @@
 
 [Search Ingredients Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Search-Ingredients-Sequence-Diagram)
 
+[Delete Recipe Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Delete-Recipe-Sequence-Diagram)
