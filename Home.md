@@ -11,3 +11,5 @@
 
 [Login Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Login-Sequence-Diagram)
 
+[Recipe Search Sequence Diagram]()
+
