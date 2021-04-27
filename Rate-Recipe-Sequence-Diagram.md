@@ -1,0 +1,1 @@
+# Rate Recipe Sequence Diagram
