@@ -15,5 +15,5 @@
 
 [Rate Recipe Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Rate-Recipe-Sequence-Diagram)
 
-
+[Search Ingredients Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Search-Ingredients-Sequence-Diagram)
 
