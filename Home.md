@@ -10,3 +10,4 @@
 [Registration Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Login-Sequence-Diagram)
+
