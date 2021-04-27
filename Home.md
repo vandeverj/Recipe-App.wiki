@@ -13,8 +13,8 @@
 
 [Recipe Search Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Recipe-Search-Sequence-Diagram)
 
-[Rate Recipe Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Rate-Recipe-Sequence-Diagram)
-
 [Search Ingredients Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Search-Ingredients-Sequence-Diagram)
 
 [Delete Recipe Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Delete-Recipe-Sequence-Diagram)
+
+[Rate Recipe Sequence Diagram](https://github.com/vandeverj/Recipe-App/wiki/Rate-Recipe-Sequence-Diagram)
